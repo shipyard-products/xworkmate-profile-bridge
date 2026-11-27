@@ -1,0 +1,21 @@
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+/bin/
+/dist/
+
+# Node / Wrangler
+node_modules/
+.wrangler/
+.dev.vars
+wrangler.deploy.toml
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/

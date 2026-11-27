@@ -1,0 +1,17 @@
+name = "xworkmate-profile-bridge-edge"
+main = "src/index.ts"
+compatibility_date = "2025-11-01"
+workers_dev = true
+
+[vars]
+ACCOUNTS_JWKS_URL = "https://accounts.svc.plus/.well-known/jwks.json"
+XWORKMATE_VAULT_URL = "https://vault.svc.plus"
+XWORKMATE_VAULT_MOUNT = "secret"
+
+[[durable_objects.bindings]]
+name = "XWORKMATE_PROFILES"
+class_name = "XWorkmateProfileDO"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["XWorkmateProfileDO"]
