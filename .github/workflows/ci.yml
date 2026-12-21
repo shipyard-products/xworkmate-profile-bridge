@@ -96,14 +96,14 @@ jobs:
           context: .
           push: ${{ github.event_name == 'push' && github.ref == 'refs/heads/main' }}
           tags: |
-            ghcr.io/ai-workspace-services/xworkmate-profile-bridge:sha-${{ github.sha }}
-            ghcr.io/ai-workspace-services/xworkmate-profile-bridge:latest
+            ghcr.io/shipyard-products/xworkmate-profile-bridge:sha-${{ github.sha }}
+            ghcr.io/shipyard-products/xworkmate-profile-bridge:latest
           cache-from: type=gha
           cache-to: type=gha,mode=max
       - name: Print image digest
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         run: |
-          echo "Image: ghcr.io/ai-workspace-services/xworkmate-profile-bridge:sha-${{ github.sha }}@${{ steps.build.outputs.digest }}"
+          echo "Image: ghcr.io/shipyard-products/xworkmate-profile-bridge:sha-${{ github.sha }}@${{ steps.build.outputs.digest }}"
           echo "Digest: ${{ steps.build.outputs.digest }}"
 
   deploy-worker:
