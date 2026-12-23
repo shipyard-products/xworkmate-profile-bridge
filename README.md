@@ -16,3 +16,9 @@ Dual-form XWorkmate profile and bridge credential microservice:
 - `PUT /api/auth/xworkmate/secrets/:target`
 - `DELETE /api/auth/xworkmate/secrets/:target`
 - `POST /api/internal/bridge/credentials/introspect`
+
+## License
+
+`LicenseRef-MITNC-1.0`
+
+- Supplemental addendum: [LICENSE-MITNC-1.0](LICENSE-MITNC-1.0) (NO CLAUDE License / `MITNC-1.0`, referencing <https://github.com/the-shop/mitnc>; applies to Shipyard Products original works and modifications only while preserving upstream/third-party notices).
